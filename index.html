@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | Chat App CSS Illustration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Rubik", sans-serif;
+        background-color: hsl(270, 20%, 96%);
+      }
+    </style>
+  </head>
+  <body class="relative min-h-screen overflow-hidden flex items-center justify-center p-6">
+
+    <!-- Background shapes -->
+    <div class="absolute top-[-350px] left-[-150px] w-[450px] h-[750px] bg-gradient-to-b from-[#8838ff] to-[#e942ff] rounded-[300px] -z-10"></div>
+    <div class="absolute bottom-[-350px] right-[-150px] w-[450px] h-[750px] bg-[#f5f3f7] rounded-[300px] -z-10"></div>
+
+    <div class="flex flex-col md:flex-row items-center justify-center gap-20 max-w-6xl">
+
+      <!-- Phone Mockup -->
+      <div class="bg-white rounded-[40px] shadow-2xl w-[270px] p-3">
+        <div class="bg-[#f5f3f7] rounded-[30px] overflow-hidden">
+
+          <!-- Header -->
+          <div class="relative bg-gradient-to-r from-[#8838ff] to-[#e942ff] text-white rounded-t-[30px] pb-4">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[130px] h-[30px] bg-white rounded-full"></div>
+            <div class="flex items-center gap-3 pt-8 px-4">
+              <img src="./images/avatar.jpg" alt="Samuel Green" class="w-8 h-8 rounded-full border-2 border-white" />
+              <div>
+                <p class="text-sm font-semibold">Samuel Green</p>
+                <p class="text-[10px] text-purple-200">Available to Walk</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat Section -->
+          <div class="p-3 flex flex-col gap-2 text-[11px]">
+
+            <!-- Left Messages -->
+            <div class="bg-[#ede5f4] text-[#9241c8] p-2 rounded-lg w-3/4">
+              That sounds great. I’d be happy with that.
+            </div>
+            <div class="bg-[#ede5f4] text-[#9241c8] p-2 rounded-lg w-3/4">
+              Could you send over some pictures of your dog, please?
+            </div>
+
+            <!-- Dog Images -->
+            <div class="flex justify-end gap-2 mt-2">
+              <img src="./images/dog-image-1.jpg" class="w-12 h-12 rounded-xl" />
+              <img src="./images/dog-image-2.jpg" class="w-12 h-12 rounded-xl" />
+              <img src="./images/dog-image-3.jpg" class="w-12 h-12 rounded-xl" />
+            </div>
+
+            <!-- Right Message -->
+            <div class="bg-white shadow-sm p-2 rounded-lg w-3/4 ml-auto">
+              She looks so happy! The time we discussed works. How long shall I take her out for?
+            </div>
+
+            <!-- Gradient Options -->
+            <div class="bg-gradient-to-r from-[#8838ff] to-[#e942ff] text-white p-3 rounded-lg w-4/5 flex justify-between items-center">
+              <span class="text-sm">30 minute walk</span>
+              <span class="font-bold">$29</span>
+            </div>
+            <div class="bg-gradient-to-r from-[#8838ff] to-[#e942ff] text-white p-3 rounded-lg w-4/5 flex justify-between items-center">
+              <span class="text-sm">1 hour walk</span>
+              <span class="font-bold">$49</span>
+            </div>
+
+            <!-- Input -->
+            <div class="bg-white rounded-full mt-3 p-2 flex justify-between items-center shadow">
+              <input type="text" placeholder="Type a message…" class="text-gray-500 text-xs outline-none pl-3 flex-1 bg-transparent">
+              <div class="bg-[#3e2753] text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">➤</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Section -->
+      <div class="max-w-sm text-center md:text-left space-y-4">
+        <h1 class="text-4xl font-bold text-[#3e2753]">Simple booking</h1>
+        <p class="text-gray-500 text-sm leading-relaxed">
+          Stay in touch with our dog walkers through the chat interface. This makes it easy to
+          discuss arrangements and make bookings. Once the walk has been completed you can rate
+          your walker and book again all through the chat.
+        </p>
+      </div>
+
+    </div>
+
+   
+  </body>
+</html>
